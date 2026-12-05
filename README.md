@@ -1,6 +1,6 @@
 # Automated Network Rack Inventory (Team 5 — ECE492 IPCV, Fall 2026)
 
-> **Final video (8–10 min):** `VIDEO_LINK_HERE` ← *replace with the public/unlisted link before submitting*
+> **Final video (8–10 min):** [Watch on Google Drive](https://drive.google.com/file/d/1Sdydsj_7eRN_LOkyzt7z5D7CDl_AaKK1/view)
 
 Given a photo of a network rack, this project detects the visible equipment (switches, patch panels, servers, routers, firewalls, PDUs, UPSs, empty slots and more — 12 classes), draws labelled boxes, and exports a per-class **inventory** as CSV and JSON. A fine-tuned **YOLOv8n** detector is compared with a **classical OpenCV contour baseline** using the same images and matching rule.
 
