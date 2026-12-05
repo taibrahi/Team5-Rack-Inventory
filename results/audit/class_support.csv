@@ -1,0 +1,37 @@
+split,class_id,class,instances
+train,0,Closed Unit,811
+train,1,Empty,364
+train,2,Firewall,40
+train,3,Gateway,37
+train,4,PDU,96
+train,5,PSU,32
+train,6,Patch Panel,752
+train,7,Router,106
+train,8,Server,213
+train,9,Storage Unit,54
+train,10,Switch,826
+train,11,UPS,114
+valid,0,Closed Unit,160
+valid,1,Empty,82
+valid,2,Firewall,11
+valid,3,Gateway,10
+valid,4,PDU,21
+valid,5,PSU,6
+valid,6,Patch Panel,136
+valid,7,Router,23
+valid,8,Server,59
+valid,9,Storage Unit,20
+valid,10,Switch,144
+valid,11,UPS,21
+test,0,Closed Unit,162
+test,1,Empty,77
+test,2,Firewall,5
+test,3,Gateway,17
+test,4,PDU,19
+test,5,PSU,6
+test,6,Patch Panel,161
+test,7,Router,29
+test,8,Server,37
+test,9,Storage Unit,19
+test,10,Switch,212
+test,11,UPS,31

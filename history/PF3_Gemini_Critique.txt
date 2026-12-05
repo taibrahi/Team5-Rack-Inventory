@@ -1,0 +1,31 @@
+1. Progress Against Milestones
+
+⚬ Milestone 1 (Target: Nov 25, 2026) — Partly complete: The 424-image dataset is split 297/64/63 across 12 classes, but the rack-grouping manifest, near-duplicate audit, 20-image visual check, and classical OpenCV baseline are missing.
+⚬ Milestone 2 (Target: Dec 2, 2026) — Partly complete: A 50-epoch YOLOv8n reference run and qualitative detection plots exist, while CSV/JSON inventory verification, per-class metrics, and ablations remain incomplete.
+⚬ Deviations: Running YOLO before finishing the OpenCV baseline and split audit reverses the PF2 sequence. Deviations in random seed (0 vs. 42), automatic optimizer, and default augmentations are transparently noted, though unexplained.
+
+2. Results and Validation
+
+⚬ Metrics: Aggregate test metrics are reported—Precision: 0.437, Recall: 0.4558, mAP@0.5: 0.423, and mAP@0.5:0.95: 0.2615 (plus final-epoch validation mAP@0.5 of 0.48325). Operating-threshold F1 and per-class metrics promised in PF1/PF2 are missing.
+⚬ Baseline Comparison: None; the OpenCV localization baseline has no reported results.
+⚬ Failure-Case Test Set: Not yet executed. Only two qualitative prediction images are shown, revealing overlapping detections, low confidence scores, and an Empty box predicted over visible lower equipment.
+
+3. Consistency with the Plan
+
+Core scope—dataset, 12 classes, YOLOv8n architecture, and the 0.75 mAP@0.5 target—remains unchanged. However, unverified data splitting and default hyperparameters weaken reproducibility and leave the 0.75 target 32.7 percentage points away.
+
+4. Technical Concerns
+
+⚬ Premature Test-Set Exposure: Evaluating the test split before locking data splits, hyperparameters, and baselines violates PF2's single-use test protocol.
+⚬ Data Leakage Risk: Without the planned rack-based split and near-duplicate audit, images from identical racks may span splits, inflating metrics.
+⚬ Unverified Artifacts: Numeric evaluator logs, operating thresholds, and CSV/JSON inventory outputs are unverified.
+
+5. Risks to Completion
+
+Unchecked annotation quality and missing rack-group manifests risk invalidating current splits. Additionally, bridging a 32.7-point mAP gap while completing the OpenCV baseline, ablations, and condition-tagged error analysis before December 2 is tight.
+
+6. Recommendations
+
+1. Complete the Dataset & Split Audit: Verify rack grouping, remove near-duplicates, inspect 20+ labeled images, and treat any revised split as a separate experiment while disclosing prior test-set exposure.
+2. Implement the OpenCV Baseline: Run the class-agnostic localization comparison at \text{IoU} \ge 0.5 on identical test images.
+3. Finish Validation-Driven Analysis: Tune thresholds/ablations strictly on validation data, verify CSV/JSON counts, and report per-class and condition-tagged failure metrics.

@@ -1,0 +1,64 @@
+image,mean_gray_0_255,ground_truth_instances,low_light_proxy,dense_rack_proxy,cable_occlusion_human_tag,angled_view_human_tag,glare_human_tag,human_confirmed,notes
+482320cc6cb05bd5c877eb96e9fad2ce_jpg.rf.180febbac2ec979324a2d866ffa0a161.jpg,105.19050058515688,13,False,False,no,yes,no,yes,slight angle; dense switches
+b91f7898f08508e9f4f03e23510ce630_jpg.rf.591db36e1793d15b792deb244466bc84.jpg,68.12104427083334,5,True,False,no,no,yes,yes,dark enclosure
+e742c6d0a437f65cc7d0b39516712400_jpg.rf.5c486976e909700364813f99fee1c09d.jpg,97.12725431728668,19,False,True,yes,yes,no,yes,"open frame, perspective, hanging cables"
+f0d2f0f049a8bd5d5bc17eb4724d12f7_jpg.rf.93856740ae035459844aad2a34d7c22d.jpg,71.14575602213542,8,False,False,yes,yes,yes,yes,"dark, glass side panel; camera watermark overlay"
+istockphoto-172473438-612x612_jpg.rf.fc35d68f6370c0cffc095e2d9c4050b2.jpg,63.49496884024928,6,True,False,yes,no,no,yes,tight crop; heavy blue cable bundle
+rack-116_jpg.rf.220651ff38bf1620d3ee3d4150b50a57.jpg,144.13863407620417,19,False,True,yes,yes,no,yes,angled aluminium frame; SAME PHOTO as train c72ed3e9
+rack-117_jpg.rf.34b27da58e3c45c9c495bf0abea147c4.jpg,114.50744164737654,19,False,True,yes,no,no,yes,hanging cables across routers
+rack-123_jpg.rf.d0807597a1c35fe798579b1d65ad320a.jpg,98.15470865801585,12,False,False,yes,no,no,yes,very dense cabling; stock watermark
+rack-130_jpg.rf.e47cc4bc90cc8ab646e5f6af7f06f07e.jpg,72.01987259476273,10,False,False,no,yes,no,yes,slight angle; shelf devices
+rack-145_jpg.rf.7485ed1f9266709bc9c81a4650eb16a8.jpg,96.54248333333334,11,False,False,yes,no,no,yes,dense patch cables; stock watermark
+rack-159_png.rf.0cfa777b5c2067e918f9dde7b86844e8.jpg,77.20028071549811,14,False,False,no,no,no,yes,clean front view
+rack-164_png.rf.e74cc097dbb1e704899a97a6a43f2c1a.jpg,103.10287444216016,14,False,False,yes,no,no,yes,dense patching; SAME RACK as test rack-175
+rack-167_png.rf.e4e94d553bf49ddacfa5d02cd56a9db7.jpg,94.49600760456273,11,False,False,yes,no,no,yes,small image; monitor inside rack
+rack-168_png.rf.18a8af06d678bbc99520b2ea96aa04e3.jpg,55.23582245430809,16,True,True,yes,no,no,yes,SAME RACK as validation bcde81db
+rack-175_png.rf.905d8e240f28ca3258b91aba922bcd4f.jpg,101.69057385750804,14,False,False,yes,no,no,yes,dense patching; SAME RACK as test rack-164
+rack-181_png.rf.36cf37edd575465d436f3494157e696d.jpg,61.34629008202834,14,True,False,yes,no,yes,yes,"dark, LED glow"
+rack-183_png.rf.078a5806d30580179626ea37fc5726e1.jpg,66.22637464168108,12,True,False,no,no,no,yes,clean front view
+rack-189_png.rf.054efebda16e96cd3a809d043638551d.jpg,91.71908875939994,14,False,False,yes,no,no,yes,very dense white patch cables
+rack-194_png.rf.c77681fc2ab1bc886dae91f7ee5c1f79.jpg,67.2691513472677,14,True,False,no,no,yes,yes,dark; monitor and keyboard in rack
+rack-1_jpg.rf.14ef69172013dee50769637ef2a60beb.jpg,38.949089141705066,11,True,False,no,no,yes,yes,"dark, blue LEDs"
+rack-209_png.rf.8c4b14739357f06d32a7a0b466134028.jpg,86.06369462853156,12,False,False,yes,yes,no,yes,slight angle; cables
+rack-22_png.rf.c967e3a4a79e591d3274aaae8157e5b6.jpg,52.470558267883675,8,True,False,no,no,no,yes,mostly clean; dark lower section
+rack-234_jpg.rf.d23def1945d7b45045ce741d666ce8dd.jpg,80.59940222931348,13,False,False,no,yes,yes,yes,blue LED strip and glass-door reflection; SAME RACK as test rack-279
+rack-249_jpg.rf.33bfbfea30022459029b62407ef963a0.jpg,73.5524859375,27,False,True,yes,no,no,yes,heavy white cable bundles; SAME PHOTO as train rack-260
+rack-251_jpg.rf.3f94d205ba1662324ae9b6518ce96ed9.jpg,109.36661470143613,10,False,False,no,yes,yes,yes,"angled, dark"
+rack-261_jpg.rf.1e3850f13cb3a5c0c64db7a83d426afc.jpg,126.0044268358625,23,False,True,yes,no,no,yes,dense patching; blurred edges
+rack-273_jpg.rf.9baa860214c62e5851c234470a3c8f66.jpg,72.82769166666667,12,False,False,no,yes,no,yes,"slight angle, small devices"
+rack-275_jpg.rf.c55c850507744a32564269a8f5e4687a.jpg,80.25886239930328,7,False,False,yes,no,no,yes,moderate cabling
+rack-279_jpg.rf.46633f2a95873c85ccb11bd6aac468f6.jpg,80.53485677083333,11,False,False,no,yes,yes,yes,blue LED strip and glass reflection; SAME RACK as test rack-234
+rack-292_jpg.rf.d647c61494b8acb4e157667a8380a669.jpg,55.77616180819603,6,True,False,yes,no,no,yes,fibre/patch cables across chassis; tight crop
+rack-296_jpg.rf.6f7ff1a89b2d754ce4157bf184e0e2b8.jpg,38.980213120404414,6,True,False,yes,no,yes,yes,"dark, cluttered shelf; SAME RACK as test rack-935"
+rack-300_jpg.rf.a19f0f19d7e25ad8d3805cb1dbf5004f.jpg,33.337077083333334,6,True,False,no,no,yes,yes,dark; red light
+rack-309_jpg.rf.06b0f39dc72a6b7bb6d0322d6dfd0e86.jpg,104.79405833333334,14,False,False,yes,no,no,yes,heavy red cable loops
+rack-322_jpg.rf.406565c6eae1d0b771c4e7ec9615ca30.jpg,88.83759851980008,5,False,False,yes,yes,yes,yes,"stock photo with lens flare, oblique"
+rack-330_jpg.rf.102a722197d0069169d1dbebc7dddcf1.jpg,64.9508611691023,11,True,False,yes,no,no,yes,"close-up, heavy cabling"
+rack-33_jpg.rf.1eda4c8b2b69f7644b7026541177c9c9.jpg,72.62196937321937,10,False,False,yes,no,no,yes,"moderate cabling, tall narrow image"
+rack-347_jpg.rf.f550ad0cac05f41b0d5c59bda0edb1ff.jpg,76.17177485380117,5,False,False,yes,yes,no,yes,strong side view in data centre
+rack-351_jpg.rf.dcf1b535b198eb933952f64b42ea3793.jpg,75.2163522479699,12,False,False,yes,no,no,yes,very heavy cable clutter
+rack-36_jpg.rf.653f0b6736984f7e9eeb681d276a25f3.jpg,71.89492041198501,11,False,False,no,no,yes,yes,"dark, LED glow"
+rack-372_jpg.rf.7e71fc0e32746778ed2909e45d95ea00.jpg,95.97256657292547,21,False,True,yes,no,no,yes,very heavy cable clutter
+rack-373_jpg.rf.daeb41a1149d25f3eb972ed7b732f240.jpg,87.29964133333333,12,False,False,yes,no,no,yes,loose cable loops over panels
+rack-394_jpg.rf.e279e2d1baff0a46877ea57565707691.jpg,79.97822584427767,3,False,False,yes,no,no,yes,"AV/audio equipment, out of domain"
+rack-408_jpg.rf.733a7da5148b9cae1cf09778b969074a.jpg,76.18626329495947,6,False,False,no,no,no,yes,low-res screenshot with UI icon
+rack-409_jpg.rf.d205fb187ea990e7ebcdd2642489d625.jpg,88.18519475649737,22,False,True,no,yes,no,yes,side perspective; SAME PHOTO as train rack-95
+rack-411_png.rf.39d9758719bbf84c67f536064a16ffda.jpg,86.73624110747933,11,False,False,yes,no,no,yes,heavy cabling
+rack-415_jpg.rf.67112b08edfffb499f2bd3eab1a91e40.jpg,98.12737952476127,6,False,False,no,no,no,yes,AV equipment; SAME PHOTO as train rack-89
+rack-425_jpg.rf.8a05355aaf0cc321c469b923cb287d98.jpg,88.20544342866073,13,False,False,no,yes,yes,yes,dark with overhead light glare
+rack-447_jpg.rf.4e2437a0e3ac3475956455dcb87fed8c.jpg,98.82586914269066,17,False,True,no,yes,no,yes,slight angle; sparse patch panels
+rack-531_jpeg.rf.eadf88b3b1419bbb18e49c224dff9bae.jpg,77.38742086098432,13,False,False,yes,no,no,yes,"small, dense cables"
+rack-656_jpg.rf.dac6ac91a540899b8296ed0cc3a59378.jpg,118.0995610995611,60,False,True,no,no,no,yes,"three racks side by side, 60 small objects, AV gear"
+rack-669_jpg.rf.8f2581363318eeb16c8c1a983e0ee4da.jpg,78.73549240983942,6,False,False,no,no,no,yes,SAME RACK/PHOTO as validation d565cb55 (resized crop)
+rack-66_jpg.rf.3e4141dcc2185c7e241c55871cb4ba62.jpg,95.64957013500702,6,False,False,no,no,no,yes,low-res screenshot with UI icon
+rack-674_jpg.rf.a5b1af0a69a3103a0afeeda16cc0e83b.jpg,77.17342278415688,8,False,False,no,yes,no,yes,angled wall cabinet
+rack-749_png.rf.0c7a729fba5f047214aaeb31aa6f1706.jpg,63.975878831184296,5,True,False,no,no,no,yes,"product shot, mostly empty"
+rack-838_webp.rf.259616ef558cc007fc2b4d678fbbd141.jpg,108.86129746835444,19,False,True,no,no,no,yes,watermark text
+rack-846_webp.rf.5a64b8d947f4f177ea7e62dec746ad66.jpg,107.01520655571512,5,False,False,no,no,no,yes,open wall-mount bracket
+rack-850_webp.rf.c38909e650a235b27b5572071be799b0.jpg,109.8335748031496,6,False,False,no,no,no,yes,small low-res image
+rack-864_webp.rf.79856a3f63dddb01ead2777501257d36.jpg,101.37067386831276,13,False,False,no,no,yes,yes,green colour cast
+rack-871_webp.rf.45457c3819c32f00fe438688e0da01c9.jpg,94.88169145662368,13,False,False,no,no,yes,yes,dark
+rack-874_webp.rf.e21b3379efb5315429945aa6669d4661.jpg,127.648252,20,False,True,no,yes,no,yes,angled; open door
+rack-915_webp.rf.bd499f59b5f1eccdaed27f2a9e57c81d.jpg,115.22661966565187,6,False,False,no,yes,no,yes,"open wall cabinet, mostly empty"
+rack-934_webp.rf.68c59d7961f0c58762470939354d3ae3.jpg,88.05912358539095,12,False,False,no,no,no,yes,clean front view
+rack-935_webp.rf.d00839d63ef5931ccb8015649b45105b.jpg,39.5106875,7,True,False,yes,no,yes,yes,"dark, cluttered shelf; SAME RACK as test rack-296"

@@ -1,0 +1,62 @@
+{
+  "method": "Visual review of contact sheets (label-review samples, validation inventories, all 63 test images), then dHash distance measured from dataset_manifest.csv.",
+  "key_point": "The automatic dHash<=3 audit only flags near-identical images. Crops/rescales of the same rack (dHash 5-33) were found only by visual inspection.",
+  "within_split_dhash_le3": {
+    "train-train": 9,
+    "valid-valid": 1,
+    "train-valid": 0,
+    "train-test": 4
+  },
+  "visually_identified_same_rack_pairs": [
+    {
+      "a": "rack-669 (test)",
+      "b": "d565cb55 (valid)",
+      "dhash": 32,
+      "type": "same photograph, resized crop",
+      "impact": "validation-test overlap; threshold selection on validation is not fully independent of test"
+    },
+    {
+      "a": "rack-168 (test)",
+      "b": "bcde81db (valid)",
+      "dhash": 17,
+      "type": "same rack, different framing",
+      "impact": "validation-test overlap"
+    },
+    {
+      "a": "rack-164 (test)",
+      "b": "rack-175 (test)",
+      "dhash": 18,
+      "type": "same rack",
+      "impact": "test images not independent; effective test size smaller"
+    },
+    {
+      "a": "rack-234 (test)",
+      "b": "rack-279 (test)",
+      "dhash": 5,
+      "type": "same rack/photo",
+      "impact": "test images not independent"
+    },
+    {
+      "a": "rack-296 (test)",
+      "b": "rack-935 (test)",
+      "dhash": 12,
+      "type": "same photograph, different resolution",
+      "impact": "test images not independent"
+    },
+    {
+      "a": "rack-10 (train)",
+      "b": "e161ee75 (train)",
+      "dhash": 0,
+      "type": "exact duplicate photograph",
+      "impact": "training duplicate only"
+    },
+    {
+      "a": "rack-392 (train)",
+      "b": "rack-10 (train)",
+      "dhash": 33,
+      "type": "same rack, different photo",
+      "impact": "training duplicate only"
+    }
+  ],
+  "conclusion": "Rack-level independence of the splits is not established. Including the 4 confirmed train-test pairs, at least 6 of 63 test images share a rack/photograph with train or validation, and 3 additional test pairs are internal repeats. A rack-grouped re-split is required before any claim of generalization."
+}

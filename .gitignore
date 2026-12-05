@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+venv/
+sample_evaluation/
+demo_inventory/
+live_demo*/
+live_sample_check*/
+reproduced_run/
+new_inventory/
+*.zip
+
+# course material, not for public posting
+docs/PF4_Instructions.docx

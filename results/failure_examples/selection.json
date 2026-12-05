@@ -1,0 +1,29 @@
+{
+  "selection": "Top three images by FP+FN after prediction inspection; illustrative examples, not a preselected challenge benchmark",
+  "examples": [
+    {
+      "image": "rack-656_jpg.rf.dac6ac91a540899b8296ed0cc3a59378.jpg",
+      "tp": "26",
+      "fp": "22",
+      "fn": "34",
+      "ground_truth": "60",
+      "predictions": "48"
+    },
+    {
+      "image": "rack-117_jpg.rf.34b27da58e3c45c9c495bf0abea147c4.jpg",
+      "tp": "3",
+      "fp": "13",
+      "fn": "16",
+      "ground_truth": "19",
+      "predictions": "16"
+    },
+    {
+      "image": "rack-372_jpg.rf.7e71fc0e32746778ed2909e45d95ea00.jpg",
+      "tp": "10",
+      "fp": "13",
+      "fn": "11",
+      "ground_truth": "21",
+      "predictions": "23"
+    }
+  ]
+}

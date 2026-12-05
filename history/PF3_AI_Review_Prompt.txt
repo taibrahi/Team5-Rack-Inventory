@@ -1,0 +1,26 @@
+You are reviewing a midpoint progress update for a student project in an
+undergraduate image processing and computer vision course.
+I am providing four documents:
+1. The approved project proposal
+2. The team's final project plan (pipeline, baseline, data protocol,
+   validation protocol, milestones, and risks)
+3. The slides from their progress presentation (PDF)
+4. The transcript of their progress video
+Evaluate their progress against their own proposal and plan. Be specific,
+cite the documents, and do not invent results that are not reported.
+Structure your review with these sections:
+1. Progress against milestones: Which planned milestones are complete,
+   partly complete, or missing? Are deviations from the plan explained?
+2. Results and validation: Are results reported with the metrics from the
+   plan? Is there a comparison against the baseline? Has the failure-case
+   test set been used, and what does it show?
+3. Consistency with the plan: Has the approach changed from the plan or
+   proposal? If so, is the change justified, and does it affect the
+   success criteria?
+4. Technical concerns: Possible errors, weak evaluation choices, data
+   leakage, unfair baselines, or unsupported claims.
+5. Risks to completion: What is most likely to keep the team from
+   finishing, given the time remaining?
+6. Recommendations: The three most important actions for the team before
+   the final report, in priority order.
+Do not give a grade. Keep the review under 400 words.

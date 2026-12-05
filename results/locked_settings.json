@@ -1,0 +1,16 @@
+{
+  "classical": {
+    "low": 50,
+    "high": 150,
+    "blur": 3,
+    "min_area": 0.005
+  },
+  "yolo": {
+    "confidence": 0.25,
+    "nms_iou": 0.45,
+    "imgsz": 640
+  },
+  "matching_iou": 0.5,
+  "selection_split": "valid",
+  "test_exposure": "historical test already evaluated in PF3"
+}

@@ -1,0 +1,21 @@
+image,reviewed_by_student,boxes_correct,class_labels_correct,notes
+rack-851_webp.rf.7a5fddf4a057fb42e8475ded94b11c34.jpg,yes,yes,mostly,Main devices boxed; large Empty box spans cabling area; red device class should be checked
+rack-834_webp.rf.40802046082899840fbc7e8d4cda67bb.jpg,yes,yes,questionable,Rack-mount Cisco router chassis appear labelled Server
+rack-15_jpg.rf.92f1630c80a2c5c7414bf5d71af7252c.jpg,yes,partial,mostly,Top Tigris power supplies and bottom enclosure unlabelled (missed objects)
+rack-602_jpg.rf.4cb338a0077ed3f92618e3c7446fc1be.jpg,yes,partial,unclear,Many overlapping boxes; label text unreadable at this size; tower units in rack boxed
+d565cb55d32da083ba6bbf728fcb9138_jpg.rf.468983892a024b688a4f99903d4d320d.jpg,yes,partial,mostly,"Shelf devices (Mac minis, NAS) on top shelf unlabelled; open area labelled Empty"
+rack-857_webp.rf.f896fa0abae27b8ffbd914fce7648b3b.jpg,yes,yes,yes,Product photo; Empty/Switch/Patch Panel boxes plausible
+rack-10_jpg.rf.68ff78b82aef629a7ff789ab0dabe9f4.jpg,yes,yes,mostly,Router with antennas on top unlabelled. EXACT DUPLICATE of train e161ee75 (dhash 0)
+c735ed74ef9a8af535ede1178b406e68_jpg.rf.5a41ef7685c5fe8d856655511706fed3.jpg,yes,partial,mostly,Two blue Cisco units near bottom unlabelled; others plausible
+rack-61_jpg.rf.ec337305e6f9dd9556f394f06346ed6d.jpg,yes,partial,mostly,Low-res web screenshot with UI overlay; large central server unlabelled
+rack-392_png.rf.ebc5fa77a40a7dc80eff6b458d4fe651.jpg,yes,partial,unclear,Very low resolution (230x476); dense overlapping boxes; same rack as rack-10/e161ee75 (different photo)
+rack-332_jpg.rf.3aeecc853b8dff1c0a14d64fd47b2a98.jpg,yes,yes,mostly,Large router chassis boxed; plausible
+c72ed3e93c5b3058654749402f1eabf9_jpg.rf.2001e85dc05d558dfe352a81737cc580.jpg,yes,partial,unclear,Angled view; heavy box overlap. SAME PHOTO as test rack-116
+rack-357_jpg.rf.d700e6dbed4bdfdf0873a65acfd37424.jpg,yes,partial,questionable,Close-up; alternating Patch Panel / Closed Unit boxes overlap heavily; cable managers labelled Closed Unit
+06674284bcfc4ee5a121aaec5b3a705d_jpg.rf.6567e9e3882ab14ea9a24491551f4f33.jpg,yes,partial,mostly,DIO media-converter chassis unlabelled; patch panels plausible
+e161ee753d1739cd01a72158cf92dbbb_jpg.rf.a807e954b4735ca3aa906e07fd1597df.jpg,yes,yes,mostly,EXACT DUPLICATE of train rack-10 (dhash 0)
+rack-842_webp.rf.4691cd608913c382ff62e1a9f06df441.jpg,yes,partial,questionable,Empty box covers shelf containing a device
+rack-870_webp.rf.00be30aa9da0c176f067e672d9e485a8.jpg,yes,yes,yes,"Server, storage, UPS and switch boxes plausible"
+rack-337_jpg.rf.b17e811a18f63825a8c97667653b008b.jpg,yes,yes,mostly,Fibre switches under heavy cable occlusion; boxes plausible
+rack-710_jpg.rf.d710c90971e581f60490fac04170488a.jpg,yes,partial,mostly,Top Cisco wireless controller and ARRIS modem unlabelled; ASA labelled Firewall correctly
+rack-399_jpg.rf.521b6b394f95d8b2bc53b8b8db40f522.jpg,yes,yes,yes,Product photo; two servers and Empty region plausible

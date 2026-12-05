@@ -1,0 +1,7 @@
+{
+  "images": 10,
+  "detections": 122,
+  "csv_json_count_consistency": "passed",
+  "manual_equipment_count_correctness": "not established; compare with ground truth and human review",
+  "inventory_scope": "all 12 dataset categories, including Empty and Closed Unit"
+}

@@ -1,0 +1,169 @@
+{
+  "status": "Exploratory. Condition tags come from visual review of the raw test images (results/condition_review.csv). The test split was previously exposed, so this is not a blind challenge set. Operating point: confidence 0.25, NMS IoU 0.45, one-to-one IoU>=0.5 matching.",
+  "class_aware": {
+    "all_test": {
+      "images": 63,
+      "tp": 535,
+      "fp": 358,
+      "fn": 240,
+      "precision": 0.5991,
+      "recall": 0.6903,
+      "f1": 0.6415
+    },
+    "cable_occlusion": {
+      "images": 31,
+      "tp": 270,
+      "fp": 201,
+      "fn": 112,
+      "precision": 0.5732,
+      "recall": 0.7068,
+      "f1": 0.6331
+    },
+    "no_cable_occlusion": {
+      "images": 32,
+      "tp": 265,
+      "fp": 157,
+      "fn": 128,
+      "precision": 0.628,
+      "recall": 0.6743,
+      "f1": 0.6503
+    },
+    "angled_view": {
+      "images": 18,
+      "tp": 155,
+      "fp": 102,
+      "fn": 68,
+      "precision": 0.6031,
+      "recall": 0.6951,
+      "f1": 0.6458
+    },
+    "frontal_view": {
+      "images": 45,
+      "tp": 380,
+      "fp": 256,
+      "fn": 172,
+      "precision": 0.5975,
+      "recall": 0.6884,
+      "f1": 0.6397
+    },
+    "glare_or_poor_lighting": {
+      "images": 16,
+      "tp": 107,
+      "fp": 78,
+      "fn": 53,
+      "precision": 0.5784,
+      "recall": 0.6687,
+      "f1": 0.6203
+    },
+    "normal_lighting": {
+      "images": 47,
+      "tp": 428,
+      "fp": 280,
+      "fn": 187,
+      "precision": 0.6045,
+      "recall": 0.6959,
+      "f1": 0.647
+    },
+    "any_challenge_condition": {
+      "images": 50,
+      "tp": 432,
+      "fp": 291,
+      "fn": 178,
+      "precision": 0.5975,
+      "recall": 0.7082,
+      "f1": 0.6482
+    },
+    "no_challenge_condition": {
+      "images": 13,
+      "tp": 103,
+      "fp": 67,
+      "fn": 62,
+      "precision": 0.6059,
+      "recall": 0.6242,
+      "f1": 0.6149
+    }
+  },
+  "class_agnostic_localization": {
+    "all_test": {
+      "images": 63,
+      "tp": 635,
+      "fp": 258,
+      "fn": 140,
+      "precision": 0.7111,
+      "recall": 0.8194,
+      "f1": 0.7614
+    },
+    "cable_occlusion": {
+      "images": 31,
+      "tp": 331,
+      "fp": 140,
+      "fn": 51,
+      "precision": 0.7028,
+      "recall": 0.8665,
+      "f1": 0.7761
+    },
+    "no_cable_occlusion": {
+      "images": 32,
+      "tp": 304,
+      "fp": 118,
+      "fn": 89,
+      "precision": 0.7204,
+      "recall": 0.7735,
+      "f1": 0.746
+    },
+    "angled_view": {
+      "images": 18,
+      "tp": 186,
+      "fp": 71,
+      "fn": 37,
+      "precision": 0.7237,
+      "recall": 0.8341,
+      "f1": 0.775
+    },
+    "frontal_view": {
+      "images": 45,
+      "tp": 449,
+      "fp": 187,
+      "fn": 103,
+      "precision": 0.706,
+      "recall": 0.8134,
+      "f1": 0.7559
+    },
+    "glare_or_poor_lighting": {
+      "images": 16,
+      "tp": 127,
+      "fp": 58,
+      "fn": 33,
+      "precision": 0.6865,
+      "recall": 0.7937,
+      "f1": 0.7362
+    },
+    "normal_lighting": {
+      "images": 47,
+      "tp": 508,
+      "fp": 200,
+      "fn": 107,
+      "precision": 0.7175,
+      "recall": 0.826,
+      "f1": 0.768
+    },
+    "any_challenge_condition": {
+      "images": 50,
+      "tp": 519,
+      "fp": 204,
+      "fn": 91,
+      "precision": 0.7178,
+      "recall": 0.8508,
+      "f1": 0.7787
+    },
+    "no_challenge_condition": {
+      "images": 13,
+      "tp": 116,
+      "fp": 54,
+      "fn": 49,
+      "precision": 0.6824,
+      "recall": 0.703,
+      "f1": 0.6925
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "python": "3.15.2 (main, Oct 25 2026, 16:57:51) [Clang 21.0.0 (clang-2100.3.34.2)]",
+  "platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+  "opencv": "5.0.0",
+  "numpy": "2.5.4",
+  "torch": "2.15.0",
+  "ultralytics": "8.4.212",
+  "evaluation_device": "cpu",
+  "date_utc": "2026-11-25T15:30:12Z",
+  "checkpoint_sha256": "dc69bac11206ddde219d5da969d1dc196ae447dc2432923397202f2b082b5991",
+  "note": "Follow-up evaluation of previously exposed test split; not a new blind test."
+}

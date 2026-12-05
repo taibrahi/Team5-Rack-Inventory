@@ -1,0 +1,53 @@
+{
+  "counts": {
+    "train": 297,
+    "valid": 64,
+    "test": 63
+  },
+  "label_errors": [
+    {
+      "image": "rack-351_jpg.rf.dcf1b535b198eb933952f64b42ea3793.jpg",
+      "error": "invalid_label",
+      "line": 11,
+      "value": "6 0.4752916666666666 0.22566844919786094 0.54175 0.061122994652406414",
+      "kind": "duplicate_annotation_removed"
+    }
+  ],
+  "exact_duplicate_groups": [],
+  "cross_split_near_duplicate_candidates": [
+    {
+      "split_a": "train",
+      "image_a": "c72ed3e93c5b3058654749402f1eabf9_jpg.rf.2001e85dc05d558dfe352a81737cc580.jpg",
+      "split_b": "test",
+      "image_b": "rack-116_jpg.rf.220651ff38bf1620d3ee3d4150b50a57.jpg",
+      "dhash_distance": 2,
+      "status": "candidate_requires_visual_confirmation"
+    },
+    {
+      "split_a": "train",
+      "image_a": "rack-260_jpg.rf.bb23fcc0218d64b022dec19ba4179b87.jpg",
+      "split_b": "test",
+      "image_b": "rack-249_jpg.rf.33bfbfea30022459029b62407ef963a0.jpg",
+      "dhash_distance": 3,
+      "status": "candidate_requires_visual_confirmation"
+    },
+    {
+      "split_a": "train",
+      "image_a": "rack-89_jpg.rf.31055920c6cb77ed5abd614b0e58caac.jpg",
+      "split_b": "test",
+      "image_b": "rack-415_jpg.rf.67112b08edfffb499f2bd3eab1a91e40.jpg",
+      "dhash_distance": 3,
+      "status": "candidate_requires_visual_confirmation"
+    },
+    {
+      "split_a": "train",
+      "image_a": "rack-95_jpg.rf.a6d9f009ae98875dff91ad0580b6d2cc.jpg",
+      "split_b": "test",
+      "image_b": "rack-409_jpg.rf.d205fb187ea990e7ebcdd2642489d625.jpg",
+      "dhash_distance": 2,
+      "status": "candidate_requires_visual_confirmation"
+    }
+  ],
+  "rack_group_independence": "not established; image filenames do not establish physical rack identity",
+  "annotation_quality": "machine checks only; manual review required"
+}

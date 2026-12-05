@@ -1,0 +1,38 @@
+[
+  {
+    "split_a": "train",
+    "image_a": "c72ed3e93c5b3058654749402f1eabf9_jpg.rf.2001e85dc05d558dfe352a81737cc580.jpg",
+    "split_b": "test",
+    "image_b": "rack-116_jpg.rf.220651ff38bf1620d3ee3d4150b50a57.jpg",
+    "dhash_distance": 2,
+    "status": "candidate_requires_visual_confirmation",
+    "visual_assessment": "same rack photograph confirmed by side-by-side inspection"
+  },
+  {
+    "split_a": "train",
+    "image_a": "rack-260_jpg.rf.bb23fcc0218d64b022dec19ba4179b87.jpg",
+    "split_b": "test",
+    "image_b": "rack-249_jpg.rf.33bfbfea30022459029b62407ef963a0.jpg",
+    "dhash_distance": 3,
+    "status": "candidate_requires_visual_confirmation",
+    "visual_assessment": "same rack photograph confirmed by side-by-side inspection"
+  },
+  {
+    "split_a": "train",
+    "image_a": "rack-89_jpg.rf.31055920c6cb77ed5abd614b0e58caac.jpg",
+    "split_b": "test",
+    "image_b": "rack-415_jpg.rf.67112b08edfffb499f2bd3eab1a91e40.jpg",
+    "dhash_distance": 3,
+    "status": "candidate_requires_visual_confirmation",
+    "visual_assessment": "same rack photograph confirmed by side-by-side inspection"
+  },
+  {
+    "split_a": "train",
+    "image_a": "rack-95_jpg.rf.a6d9f009ae98875dff91ad0580b6d2cc.jpg",
+    "split_b": "test",
+    "image_b": "rack-409_jpg.rf.d205fb187ea990e7ebcdd2642489d625.jpg",
+    "dhash_distance": 2,
+    "status": "candidate_requires_visual_confirmation",
+    "visual_assessment": "same rack photograph confirmed by side-by-side inspection"
+  }
+]

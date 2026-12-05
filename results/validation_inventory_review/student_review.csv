@@ -1,0 +1,11 @@
+image,boxes_match_visible_equipment,counts_checked,class_labels_checked,notes
+d565cb55d32da083ba6bbf728fcb9138_jpg.rf.468983892a024b688a4f99903d4d320d.jpg,mostly,yes,mostly,Main rack units detected; top-shelf devices missed (also missing in labels)
+rack-504_jpg.rf.3dfa8b5bdcf9721ebcbbba832f33b073.jpg,mostly,yes,questionable,Cable managers predicted as Closed Unit; stock watermark
+bcde81db053d3e0e31955a8413d67505_jpg.rf.5e02eafe7b9fa94357dae35a1763bfdc.jpg,mostly,yes,mostly,Most units boxed; Hikvision NVR and small shelf boxes partly missed
+rack-380_jpeg.rf.67d101d81b1a9ab8841ea90a47294cf5.jpg,partial,yes,unclear,Dim image; many low-confidence overlapping boxes
+rack-238_jpg.rf.28a6e8af7703428687460d2b98e061d2.jpg,yes,yes,mostly,Close-up; patch panels and switch detected; watermark text present
+rack-836_webp.rf.b72b391279d22ebc0db33b3946080562.jpg,mostly,yes,mostly,Labelled Cisco switches SW1-3 detected; overlapping boxes on router stack
+rack-876_webp.rf.5c692dae3674d83c8166fdb75e3eb18f.jpg,no,yes,unclear,Rear view of servers: only upper ~5 of ~12 servers detected (missed objects)
+rack-100_jpg.rf.0c661680e515877e33fff552da7b9073.jpg,mostly,yes,mostly,Servers and switches boxed; open bay predicted Empty
+rack-126_jpg.rf.33375531100bf0453711b5c053309b78.jpg,mostly,yes,questionable,EMC Isilon storage predicted Closed Unit; blank panels Closed Unit plausible
+rack-65_jpg.rf.d4cf212900bf1cc1b8231b1198b3662e.jpg,partial,yes,unclear,Small image; dense overlapping low-confidence boxes

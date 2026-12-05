@@ -1,0 +1,16 @@
+{
+  "purpose": "Fresh-environment reviewer simulation of the README quick-evaluation path",
+  "machine": "Clean Linux x86_64 container, CPU only (not the original macOS machine)",
+  "python": "3.12",
+  "install": "pip/uv install -r requirements.txt succeeded with all pins (torch 2.15.0, ultralytics 8.4.212, opencv-python 5.0.0.93, numpy 2.5.4); download+install about 6.5 minutes",
+  "python_3_10_result": "FAILED: torch==2.15.0 and numpy==2.5.4 have no wheels for Python 3.10 (numpy 2.5 requires Python >= 3.12). README now states Python >= 3.12.",
+  "src/test_metrics.py": "PASS (about 8 s)",
+  "src/evaluate_sample.py": {
+    "runtime_seconds": 10,
+    "classical_localization": {"tp": 7, "fp": 72, "fn": 83},
+    "yolo_localization": {"tp": 52, "fp": 24, "fn": 38, "f1": 0.6265},
+    "yolo_class_aware": {"tp": 40, "fp": 36, "fn": 50, "f1": 0.4819}
+  },
+  "cross_check": "The YOLO counts exactly equal the sum of the same four images in results/yolo_localization_per_image.csv (52/24/38) and results/yolo_class_aware_per_image.csv (40/36/50) from the full-test run on macOS.",
+  "src/inventory.py sample_data/test/images --output demo_inventory": "PASS; wrote annotated images, detections.csv, inventory_counts.csv, inventory.json, export_validation.json for 4 images"
+}

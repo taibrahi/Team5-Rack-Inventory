@@ -1,0 +1,7 @@
+{
+  "report_pages": 6,
+  "test_inventory_csv_json_consistency": "passed for 63 images",
+  "validation_inventory_csv_json_consistency": "passed for 10 images",
+  "python_source_no_hardcoded_local_paths": true,
+  "included_model_sha256": "dc69bac11206ddde219d5da969d1dc196ae447dc2432923397202f2b082b5991"
+}
