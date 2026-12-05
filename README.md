@@ -1,4 +1,4 @@
-# Automated Network Rack Inventory (Team 5 — ECE492 IPCV, Fall 2026)
+# Automated Network Rack Inventory (Team 5  ECE492 IPCV, Fall 2026)
 
 > **Final video (8–10 min):** [Watch on Google Drive](https://drive.google.com/file/d/1Sdydsj_7eRN_LOkyzt7z5D7CDl_AaKK1/view)
 
